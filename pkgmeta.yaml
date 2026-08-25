@@ -1,0 +1,6 @@
+package-as: SaveRenderScale
+enable-nolib-creation: no
+ignore:
+  - docs
+  - AGENTS.md
+  - Libs/LibStub/tests
