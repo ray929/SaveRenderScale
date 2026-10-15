@@ -1,4 +1,4 @@
-## Interface: 120100
+## Interface: 120105
 ## Title: Save Render Scale
 ## Notes: Save and apply render scale per Battle.net account
 ## Title-zhCN: 保存渲染比例
@@ -9,5 +9,6 @@
 ## IconTexture: Interface\Icons\INV_Misc_Spyglass_03
 ## DefaultState: enabled
 ## Category: Account
+## X-Curse-Project-ID: 1462881
 
 SaveRenderScale.lua

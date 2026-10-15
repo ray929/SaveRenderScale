@@ -34,7 +34,7 @@ Built for multiboxers: each account remembers its own Render Scale and restores 
 
 ### 兼容性
 
-- 适用于《魔兽世界》12.0 / 12.0.1 / 12.1
+- 适用于《魔兽世界》12.0 / 12.0.1 / 12.1 / 12.1.5
 
 ## English
 
@@ -65,4 +65,4 @@ This addon records the Render Scale per account. Whenever you log in, it automat
 
 ### Compatibility
 
-- For World of Warcraft 12.0 / 12.0.1 / 12.1
+- For World of Warcraft 12.0 / 12.0.1 / 12.1 / 12.1.5
