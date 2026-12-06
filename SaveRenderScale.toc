@@ -1,4 +1,4 @@
-## Interface: 120105
+## Interface: 120107
 ## Title: Save Render Scale
 ## Notes: Save and apply render scale per Battle.net account
 ## Title-zhCN: 保存渲染比例
